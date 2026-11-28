@@ -1,7 +1,7 @@
 # Hi, I'm Manak Gupta
 
 Full-stack & AI engineer: React, Node.js, Laravel and AWS, plus LLM apps with RAG and agentic AI.
-3+ years building production web apps. Open to remote roles.
+4+ years building production web apps. Open to remote roles.
 
 ## Projects
 
